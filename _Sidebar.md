@@ -14,6 +14,6 @@
 * **Usage Guide**
   * Configuration
   * Instructions
-* Acknowledgements
-* Licensing
+* [Acknowledgements](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki#acknowledgements)
+* [Licensing](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki#licensing)
 
