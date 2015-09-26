@@ -1,8 +1,3 @@
-Instructions to install and configure the Nagios AutoIDM
-
-* [Installing AutoIDM extension](#)
-* [Final configurations](#)
-
 ### Installing AutoIDM extension
 
 1. Clone the repository:
