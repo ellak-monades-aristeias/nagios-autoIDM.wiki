@@ -10,8 +10,8 @@
     * [Installing required Nagios3 plugins for service checks](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki/Setting-up-the-environment#installing-required-nagios3-plugins-for-service-checks)
   * Setting up autoIDM
     * [Extension setup](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki/Installation-Guide#installing-autoidm-extension)
-* **Usage Guide**
+* **Usage Manual**
   * [Configuration](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki/Usage-Guide#autoidm-extension-configuration-options)
-  * [Instructions]
+  * [Frontend Usage Guidelines](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki/Usage-Guide#autoidm-usage-guidelines)
 * [Acknowledgements](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki#acknowledgements)
 * [Licensing](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki#licensing)
