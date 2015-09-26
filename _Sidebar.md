@@ -11,7 +11,7 @@
   * Setting up autoIDM
     * [Extension setup](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki/Installation-Guide#installing-autoidm-extension)
 * **Usage Guide**
-  * Configuration
-  * Instructions
+  * [Configuration](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki/Usage-Guide#autoidm-extension-configuration-options)
+  * [Instructions]
 * [Acknowledgements](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki#acknowledgements)
 * [Licensing](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki#licensing)
