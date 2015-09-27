@@ -28,3 +28,21 @@ AutoIDM device support and general functionality is not static. The extension ca
 
 
 ### AutoIDM usage guidelines
+
+The Nagios AutoIDM extension can be used to identify services running on a single host or an entire scanned subnet. Specifically, the usage guidelines can be summarized in the following points:
+
+* **Add host(s) to be monitored**
+  The first section of the AutoIDM frontend can be used to define new host(s) that should be monitored based on the type of device and services running. For each host, the administrator needs to define:
+    - the IPv4 address
+    - the desired Hostname, and Domain name separated by a dot (e.g. <HostName>.<DomainName>)
+    - the hostgroup category that this host belongs to (the hostgroup list is dynamically updated based on the config file (see [here](https://github.com/ellak-monades-aristeias/nagios-autoIDM/wiki/Usage-Guide#autoidm-extension-configuration-options))
+  The administrator can add more than one hosts each time, by using the _Add Row_ button. The form is submitted by pressing the _Add Host(s)_ button
+
+* **Delete host(s)**
+  Follow the same procedure as above, but instead of _Add Host(s)_ hit the _Delete Host(s)_ button.
+
+* **Scan subnet, Identify hosts and services running, and monitor them**
+  For the second section of the autoIDM frontend, the administrator needs to provide the:
+    - Host Range: SubnetID and Prefix that defines the subnet that the administrator wishes to scan, identify, and monitor. Input must follow the following format: <SubnetID>/<Prefix> 
+    - Subnet Name: For the administrator to be able to visually discern the scanned and identified devices within the nagios platform, autoIDM uses the provided Subnet Name as a suffix in the name of each device. As an example, if the administrator assigns _TestSubnet_ and defines the _192.168.1.0/24_ subnet to be scanned, each device found will be named as _<DeviceTypeX>.TestSubnet_, where _DeviceType_ is the hostgroup the device was matched with, and _X_ is an increment number.
+  Once the form is filled, press the _Add Subnet_ button to start the process.
